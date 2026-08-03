@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+body {
+    background: #f5f5f7;
+    padding: 30px
+}
+
+.container {
+    max-width: 900px;
+    margin: auto
+}
+
+.card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+    margin-bottom: 25px
+}
+
+.card h2 {
+    font-size: 38px;
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.welcome h1 {
+    font-size: 34px;
+    margin-bottom: 15px
+}
+
+.welcome p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.mt {
+    margin-top: 18px
+}
+
+
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 0
+}
+
+.icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2ebff;
+    color: #6a22d9;
+    font-size: 24px
+}
+
+.complete .icon {
+    background: #dcf8e8;
+    color: #16a34a
+}
+
+.current .icon {
+    background: #fff4dc;
+    color: #f59e0b
+}
+
+.line {
+    width: 2px;
+    height: 28px;
+    background: #d9d9d9;
+    margin-left: 28px
+}
+
+.content {
+    flex: 1
+}
+
+.content h3 {
+    font-size: 24px;
+    margin-bottom: 6px
+}
+
+.content p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5
+}
+
+.badge {
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 14px
+}
+
+.green {
+    background: #dcfce7;
+    color: #15803d
+}
+
+.orange {
+    background: #ffedd5;
+    color: #b45309
+}
+
+.purple {
+    background: #efe6ff;
+    color: #6d28d9
+}
+
+.info {
+    background: #f6efff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 20px
+}
+
+.info h3 {
+    color: #6a22d9;
+    margin-bottom: 10px
+}
+
+.btn {
+    margin-top: 20px;
+    background: linear-gradient(90deg, #5d16d8, #7b2cff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold
+}
+
+.secure {
+    text-align: center;
+    color: #777;
+    margin-top: 18px
+}
+
+.help {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.help h3 {
+    margin-bottom: 6px
+}
+
+.help .fa-whatsapp {
+    color: #16a34a
+}
+
+button {
+    padding: 12px 24px;
+    border: 2px solid #16a34a;
+    background: #fff;
+    color: #16a34a;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer
+}
+
+
+
+
+
+.content h3 {
+    font-size: 18px;
+}
+
+ 
+
+@media(max-width:768px) {
+    body {
+        padding: 12px;
+    }
+
+    .welcome {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px
+    }
+
+    .welcome h1 {
+        font-size: 28px;
+    }
+
+    .welcome p {
+        font-size: 14px;
+    }
+
+    .card {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .card h2 {
+        font-size: 26px;
+    }
+
+    .content h3 {
+        font-size: 17px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .step {
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .badge {
+        font-size: 12px;
+        padding: 6px 12px
+    }
+
+    .help {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center
+    }
+
+    .house {
+        width: 140px;
+        height: 140px;
+        font-size: 60px
+    }
+
+    html {
+        font-size: 14px;
+    }
+    .btn{
+    font-size: 16px;
+    }
+}
